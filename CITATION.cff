@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: If you use this software, please cite the paper below.
+title: ALBA-Assistant
+type: software
+authors:
+- family-names: Muñoz-Heredia
+  given-names: Daniel
+- family-names: Varela-Vaca
+  given-names: Ángel Jesús
+- family-names: Borrego
+  given-names: Diana
+- family-names: Gómez-López
+  given-names: María Teresa
+repository-code: https://github.com/IDEA-Research-Group/alba-assistant
+license: GPL-3.0
+preferred-citation:
+  type: article
+  title: Optimising secure and sustainable smart home configurations
+  authors:
+  - family-names: Muñoz-Heredia
+    given-names: Daniel
+  - family-names: Varela-Vaca
+    given-names: Ángel Jesús
+  - family-names: Borrego
+    given-names: Diana
+  - family-names: Gómez-López
+    given-names: María Teresa
+  doi: 10.1016/j.iot.2025.101637
+  journal: Internet of Things
+  volume: 32
+  start: '101637'
+  year: 2025
+  month: 7
